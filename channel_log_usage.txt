@@ -1,0 +1,2 @@
+# /channel_log usage
+# [YYYY-MM-DD HH:MM:SS EGY] service=<bot> | guild_id=<id> | guild_name=<name> | channel_id=<id> | channel_name=<name> | action=set | set_by=<user> (<id>)
